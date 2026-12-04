@@ -1,10 +1,16 @@
-import LoginPage from './components/LoginPage'
+import { Route, Routes } from "react-router-dom"
+import LoginPage from "./components/LoginPage/LoginPage"
+import Home from "./pages/Home"
+
 
 function App() {
 
   return (
     <>
-      <LoginPage/>
+      <Routes>
+          <Route path="/" element={<LoginPage/>} />
+          <Route path="/home" element={<Home/>} />
+        </Routes>
     </>
   )
 }

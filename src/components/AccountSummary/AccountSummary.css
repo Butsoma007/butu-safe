@@ -1,0 +1,73 @@
+
+.account-summary {
+    width: 100%;
+    max-width: 450px;
+    padding: 10px 12px;
+    background: transparent;
+    border-radius: 12px;
+    font-family: Arial, sans-serif;
+    color: #292929;
+    /* box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06); */
+}
+
+.account-section {
+    width: 100%;
+}
+
+.account-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 2px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.account-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+}
+
+.account-heading strong {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.arrow {
+    font-size: 8px;
+    transform: rotate(0deg);
+    transition: transform 0.25s ease;
+    color: #555;
+}
+
+.arrow.open {
+    transform: rotate(90deg);
+}
+
+.account-children {
+    padding-left: 14px;
+    animation: slideDown 0.25s ease;
+}
+
+.account-child {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3px 0;
+    font-size: 11px;
+    color: #555;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

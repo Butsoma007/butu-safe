@@ -12,4 +12,10 @@ body{
     font-family: 'Science Gothic', Verdana, Geneva, Tahoma, sans-serif;
     min-width: 320px;
     min-height: 100vh;
+    /* background-color: #262525; */
+    background: url('/bg_img.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow-y: auto;
+    overflow-x: hidden;
 }
